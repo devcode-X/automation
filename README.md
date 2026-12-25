@@ -1,5 +1,7 @@
 # 🤖 automation
 
+Run `python check_log.py` to report missing dates in the existing UTC update log. The check only reads the log.
+
 > **Set it and forget it** — GitHub Actions workflows that keep your repositories fresh, consistent, and up-to-date around the clock.
 
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
